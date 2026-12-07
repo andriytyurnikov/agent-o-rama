@@ -40,11 +40,11 @@
                  [http-kit "2.8.0" :exclusions [org.clojure/clojure]]
 
                  ;; ui dependencies
-                 [ring/ring-core "1.9.5" :exclusions [org.clojure/clojure]]
-                 [ring/ring-codec "1.2.0" :exclusions [org.clojure/clojure]]
+                 [ring/ring-core "1.15.5" :exclusions [org.clojure/clojure]]
+                 [ring/ring-codec "1.3.0" :exclusions [org.clojure/clojure]]
                  [ring/ring-defaults "0.4.0" :exclusions [org.clojure/clojure]]
                  [ring-cors/ring-cors "0.1.13" :exclusions [org.clojure/clojure]]
-                 [com.cognitect/transit-clj "1.0.333" :exclusions [org.clojure/clojure]]
+                 [com.cognitect/transit-clj "1.1.363" :exclusions [org.clojure/clojure]]
                  [com.cognitect/transit-cljs "0.8.280" :exclusions [org.clojure/clojure]]]
   :test-selectors
   {:default (complement #(re-find #"^com\.rpl\.agent\-o\-rama\.ui" (str (:ns %))))
@@ -80,12 +80,12 @@
                            [org.clojars.abhinav/snitch "0.1.16"]]}
              :examples   {:test-paths   ["examples/clj/test"]
                           :source-paths ["examples/clj/src"]}
-             :provided   {:dependencies [[com.rpl/rama "1.9.0"]
-                                         [org.clojure/clojure "1.12.4"]]}
+             :provided   {:dependencies [[com.rpl/rama "1.10.0"]
+                                         [org.clojure/clojure "1.12.6"]]}
              :gen        {:prep-tasks   []
                           :source-paths ["scripts"]
                           :dependencies [[comb "0.1.1"]
-                                         [org.clojure/clojure "1.12.4"]]}
+                                         [org.clojure/clojure "1.12.6"]]}
              :ui         {:source-paths ["test/cljs"]
                           :dependencies [[com.rpl/specter "1.1.4"] ;; only cljs
                                          [com.pitch/uix.core "1.4.3"]
@@ -98,7 +98,7 @@
                                          [metosin/reitit-malli "0.7.2"]
                                          ;; to fix dynlink error on arm macs
                                          [net.java.dev.jna/jna "5.17.0"]
-                                         [org.clojure/clojure "1.12.4"]
+                                         [org.clojure/clojure "1.12.6"]
                                          [prismatic/schema "1.4.1"]]}
              :test       {:jvm-opts ["-Daor.test.runner=1"]}
              :nrepl-port {:repl-options {:port 7888}}}
