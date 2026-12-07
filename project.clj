@@ -22,27 +22,27 @@
   :dependencies [[com.rpl/rama-helpers "0.10.0" :exclusions [org.clojure/clojure]]
                  [com.github.f4b6a3/uuid-creator "6.1.1"]
                  [dev.langchain4j/langchain4j
-                  "1.18.1"
+                  "1.24.1"
                   :exclusions
                   [org.slf4j/slf4j-api]]
                  [com.networknt/json-schema-validator
-                  "1.5.8"
+                  "1.5.9"
                   :exclusions
                   [org.slf4j/slf4j-api
                    com.fasterxml.jackson.core/jackson-databind
                    com.fasterxml.jackson.dataformat/jackson-dataformat-yaml
                    com.ethlo.time/itu]]
                  [com.jayway.jsonpath/json-path
-                  "2.9.0"
+                  "2.10.0"
                   :exclusions
                   [org.slf4j/slf4j-api]]
                  [expound "0.9.0" :exclusions [org.clojure/clojure]]
-                 [http-kit "2.8.0" :exclusions [org.clojure/clojure]]
+                 [http-kit "2.8.1" :exclusions [org.clojure/clojure]]
 
                  ;; ui dependencies
                  [ring/ring-core "1.15.5" :exclusions [org.clojure/clojure]]
                  [ring/ring-codec "1.3.0" :exclusions [org.clojure/clojure]]
-                 [ring/ring-defaults "0.4.0" :exclusions [org.clojure/clojure]]
+                 [ring/ring-defaults "0.7.1" :exclusions [org.clojure/clojure]]
                  [ring-cors/ring-cors "0.1.13" :exclusions [org.clojure/clojure]]
                  [com.cognitect/transit-clj "1.1.363" :exclusions [org.clojure/clojure]]
                  [com.cognitect/transit-cljs "0.8.280" :exclusions [org.clojure/clojure]]]
@@ -68,15 +68,15 @@
                                               "-Xmx6g"]
                           :dependencies
                           [[meander/epsilon "0.0.650"]
-                           [dev.langchain4j/langchain4j-open-ai "1.18.1"]
+                           [dev.langchain4j/langchain4j-open-ai "1.24.1"]
                            [dev.langchain4j/langchain4j-web-search-engine-tavily
-                            "1.8.0-beta15"]
-                           [thheller/shadow-cljs "3.1.7"]
-                           [etaoin "1.1.43"]
-                           [com.blockether/spel "0.7.11"]
+                            "1.24.1-beta34"]
+                           [thheller/shadow-cljs "3.5.15"]
+                           [etaoin "1.1.44"]
+                           [com.blockether/spel "0.9.58"]
                            [clj-test-containers/clj-test-containers "0.7.4"]
-                           [org.testcontainers/testcontainers "2.0.3"]
-                           [clj-kondo "2025.09.22"]
+                           [org.testcontainers/testcontainers "2.0.5"]
+                           [clj-kondo "2026.12.01"]
                            [org.clojars.abhinav/snitch "0.1.16"]]}
              :examples   {:test-paths   ["examples/clj/test"]
                           :source-paths ["examples/clj/src"]}
@@ -92,7 +92,7 @@
                                          [com.pitch/uix.dom "1.4.3"]
                                          [re-frame "1.4.3"]
                                          [com.shipclojure/re-frame-query "0.5.0"]
-                                         [thheller/shadow-cljs "3.1.7"]
+                                         [thheller/shadow-cljs "3.5.15"]
                                          [cider/cider-nrepl "0.57.0"]
                                          [metosin/reitit-frontend "0.7.2"]
                                          [metosin/reitit-malli "0.7.2"]
